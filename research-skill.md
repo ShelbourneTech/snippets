@@ -1,8 +1,10 @@
-<!-- ~/.config/opencode/skills/research/SKILL.md -->
+`~/.config/opencode/skills/research/SKILL.md`
+
+
+```text
 ---
 name: research
-description: Use when researching factual information using web search (Kagi/Dyngle) and WebFetch. Covers source evaluation via the SIFT method, authority signals, corroboration, and how to handle and label uncertain findings.
-
+description: Use when researching factual information using web search (Kagi) and WebFetch. Covers source evaluation via the SIFT method, authority signals, corroboration, and how to handle and label uncertain findings.
 ---
 
 # Research skill
@@ -37,3 +39,4 @@ When you are uncertain about a finding:
 - If a finding cannot be corroborated, say so rather than omitting it — record it as unverified
 - If the uncertainty would materially affect a recommendation, note this in your output
 - Pay particular attention to individuals or organizations with the same or similar name. When in doubt, label or exclude information collected from that source.
+```
